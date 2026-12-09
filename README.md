@@ -99,6 +99,8 @@ Every figure was checked against hand calculations on the source sheets.
 !\[Partner Performance](screenshots/partner\_performance.png)
 !\[Division and Districts](screenshots/division\_districts.png)
 !\[Sales Funnel](screenshots/sales\_funnel.png)
+![Power BI data model](screenshots/data_model.png)
+![Excel workbook, Partner_Master sheet](screenshots/excel_workbook.png)
 
 ## 7\. How to open the files
 
